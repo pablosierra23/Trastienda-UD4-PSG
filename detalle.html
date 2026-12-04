@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Trastienda · La paciente silenciosa</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" aria-label="Volver al inicio">←</a>
+    </header>
+
+    <main class="book-detail">
+        <div class="book-cover-wrap">
+            <img class="card-cover" src="img/lapaciente.webp" alt="Portada de La paciente silenciosa">
+            <span class="badge badge--featured">Más vendido</span>
+        </div>
+
+        <h1>La paciente silenciosa</h1>
+        <p class="book-author">Alex Michaelides</p>
+        <p class="book-price">19,90 €</p>
+
+        <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+
+        <section class="book-synopsis">
+            <h2>Sinopsis</h2>
+            <p>Una mujer aparece junto al cadáver de su marido y, desde ese día, no vuelve a pronunciar una sola
+                palabra. Un psicoterapeuta se obsesiona con romper su silencio y descubrir qué ocurrió realmente
+                aquella noche.</p>
+            <p>Entre sesiones y secretos, la verdad se va desvelando poco a poco hasta un final que lo cambia
+                todo.</p>
+        </section>
+
+        <section>
+            <h2>Ficha técnica</h2>
+            <ul class="book-specs">
+                <li>ISBN: 978-84-000-0000-0</li>
+                <li>Páginas: 352</li>
+                <li>Editorial: Debolsillo</li>
+                <li>Encuadernación: Tapa dura</li>
+            </ul>
+        </section>
+    </main>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+        <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+        <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+        <a href="carrito.html">Ir a la cesta</a>
+        <form method="dialog">
+            <button type="submit">Seguir comprando</button>
+        </form>
+    </dialog>
+
+</body>
+
+</html>
