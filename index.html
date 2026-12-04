@@ -8,14 +8,29 @@
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <header>
         <a href="index.html">La Trastienda</a>
-        <button type="button" aria-label="Buscar">🔍</button>
-        <button type="button" aria-label="Abrir menú">☰</button>
+        <button type="button" aria-label="Buscar">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+            </svg>
+        </button>
+        <button type="button" aria-label="Abrir menú">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 6h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 18h16"></path>
+            </svg>
+        </button>
     </header>
 
     <main>
@@ -24,6 +39,7 @@
         <section>
             <h2>Novedades</h2>
             <article class="card">
+                <img class="card-cover" src="img/lapaciente.webp" alt="Portada de La paciente silenciosa">
                 <h3 class="card-title"><a href="detalle.html">La paciente silenciosa</a></h3>
                 <p class="card-author">Alex Michaelides</p>
                 <p class="card-price">19,90 €</p>
@@ -48,6 +64,7 @@
         <section>
             <h2>Recomendados</h2>
             <article class="card">
+                <img class="card-cover" src="img/elsilencio.webp" alt="Portada de El silencio de la ciudad blanca">
                 <span class="badge">Más vendido</span>
                 <h3 class="card-title"><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
                 <p class="card-author">Eva García Sáenz de Urturi</p>
