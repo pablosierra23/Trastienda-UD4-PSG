@@ -1,8 +1,17 @@
+/* ==================================================
+    1. RESET GENERAL Y MODELO DE CAJA
+================================================== */
+
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
+
+
+/* ==================================================
+    2. VARIABLES GLOBALES: COLORES, FUENTES Y SOMBRAS
+================================================== */
 
 :root {
     --color-primary-50: #DBE5FC;
@@ -74,6 +83,11 @@
     --bg-backdrop: rgb(15 23 42 / 0.55);
 }
 
+
+/* ==================================================
+    3. CONFIGURACIÓN GENERAL DE LA PÁGINA
+================================================== */
+
 body {
     font-family: var(--font-body);
     font-size: var(--text-base);
@@ -86,6 +100,11 @@ body {
     margin-inline: auto;
     padding-inline: 1rem;
 }
+
+
+/* ==================================================
+    4. TÍTULOS Y TIPOGRAFÍA
+================================================== */
 
 h1,
 h2,
@@ -109,6 +128,11 @@ h3 {
     font-size: var(--text-lg);
 }
 
+
+/* ==================================================
+    5. PÁRRAFOS Y ENLACES
+================================================== */
+
 p {
     max-width: 65ch;
 }
@@ -118,6 +142,11 @@ a {
     text-decoration: none;
 }
 
+
+/* ==================================================
+    6. IMÁGENES, PICTURE Y SVG
+================================================== */
+
 img,
 picture,
 svg {
@@ -125,6 +154,11 @@ svg {
     height: auto;
     display: block;
 }
+
+
+/* ==================================================
+    7. BOTONES DE SOLO ICONO
+================================================== */
 
 button[aria-label] {
     background: transparent;
@@ -144,6 +178,11 @@ button[aria-label] {
     }
 }
 
+
+/* ==================================================
+    8. ICONOS
+================================================== */
+
 .icon {
     display: inline-block;
     width: 1.25rem;
@@ -151,9 +190,19 @@ button[aria-label] {
     vertical-align: middle;
 }
 
+
+/* ==================================================
+    9. CONTENIDO PRINCIPAL
+================================================== */
+
 main {
     padding-block-end: 5rem;
 }
+
+
+/* ==================================================
+    10. HEADER / CABECERA
+================================================== */
 
 header {
     background-color: var(--brand);
@@ -183,6 +232,11 @@ header {
     }
 }
 
+
+/* ==================================================
+    11. TARJETAS DE LIBROS (CARD)
+================================================== */
+
 article.card {
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
@@ -206,6 +260,11 @@ article.card {
 
 }
 
+
+/* ==================================================
+    12. TÍTULO DE LAS TARJETAS
+================================================== */
+
 .card-title {
     color: var(--text-main);
     font-size: var(--text-lg);
@@ -221,10 +280,20 @@ article.card {
     }
 }
 
+
+/* ==================================================
+    13. AUTOR DE LAS TARJETAS
+================================================== */
+
 .card-author {
     color: var(--text-muted);
     font-size: var(--text-sm);
 }
+
+
+/* ==================================================
+    14. PRECIO DE LAS TARJETAS
+================================================== */
 
 .card-price {
     color: var(--brand);
@@ -232,6 +301,10 @@ article.card {
     font-size: var(--text-base);
 }
 
+
+/* ==================================================
+    15. PORTADAS DE LOS LIBROS
+================================================== */
 
 .card-cover {
     width: 100%;
@@ -241,6 +314,11 @@ article.card {
     background-color: var(--color-neutral-100);
     margin-block-end: 0.75rem;
 }
+
+
+/* ==================================================
+    16. BADGES / ETIQUETAS
+================================================== */
 
 .badge {
     position: absolute;
@@ -260,6 +338,11 @@ article.card {
     }
 }
 
+
+/* ==================================================
+    17. BOTONES PRINCIPALES
+================================================== */
+
 .card button[type="button"],
 .btn-primary {
     background-color: var(--brand);
@@ -278,9 +361,19 @@ article.card {
     }
 }
 
+
+/* ==================================================
+    18. COMBINADOR HERMANO ADYACENTE
+================================================== */
+
 h2+.card {
     border-top: 3px solid var(--brand);
 }
+
+
+/* ==================================================
+    19. NAV / BARRA DE NAVEGACIÓN INFERIOR
+================================================== */
 
 nav {
     background-color: var(--bg-surface);
@@ -324,6 +417,11 @@ nav {
     }
 }
 
+
+/* ==================================================
+    20. MENÚ LATERAL / DRAWER / POPOVER
+================================================== */
+
 .drawer {
     position: fixed;
     inset-block: 0;
@@ -343,6 +441,11 @@ nav {
     }
 }
 
+
+/* ==================================================
+    21. VENTANA MODAL / DIALOG
+================================================== */
+
 .modal {
     max-width: min(90vw, 350px);
     padding: 1.5rem;
@@ -357,6 +460,11 @@ nav {
     }
 }
 
+
+/* ==================================================
+    22. CONTENEDOR DE PORTADA EN DETALLE
+================================================== */
+
 .book-cover-wrap {
     position: relative;
     isolation: isolate;
@@ -364,14 +472,29 @@ nav {
     margin-block-start: 1rem;
 }
 
+
+/* ==================================================
+    23. PORTADA DEL LIBRO EN DETALLE
+================================================== */
+
 .book-detail .card-cover {
     width: 200px;
 }
+
+
+/* ==================================================
+    24. AUTOR EN DETALLE
+================================================== */
 
 .book-author {
     color: var(--text-muted);
     font-size: var(--text-sm);
 }
+
+
+/* ==================================================
+    25. PRECIO EN DETALLE
+================================================== */
 
 .book-price {
     color: var(--brand);
@@ -380,9 +503,19 @@ nav {
     font-weight: 700;
 }
 
+
+/* ==================================================
+    26. SINOPSIS DEL LIBRO
+================================================== */
+
 .book-synopsis {
     max-width: 65ch;
 }
+
+
+/* ==================================================
+    27. LÍNEA DECORATIVA DE LOS TÍTULOS (::AFTER)
+================================================== */
 
 section > h2 {
     &::after {
@@ -396,6 +529,11 @@ section > h2 {
     }
 }
 
+
+/* ==================================================
+    28. ELEMENTO DECORATIVO DEL BADGE (::BEFORE)
+================================================== */
+
 .badge--featured::before {
     content: "";
     display: inline-block;
@@ -405,6 +543,11 @@ section > h2 {
     border-radius: 50%;
     background-color: currentColor;
 }
+
+
+/* ==================================================
+    29. LETRA CAPITULAR DE LA SINOPSIS (::FIRST-LETTER)
+================================================== */
 
 .book-synopsis > p:first-of-type::first-letter {
     font-family: var(--font-display);
@@ -416,10 +559,20 @@ section > h2 {
     color: var(--brand);
 }
 
+
+/* ==================================================
+    30. VIÑETAS DE LA FICHA TÉCNICA (::MARKER)
+================================================== */
+
 .book-specs li::marker {
     color: var(--brand);
     font-weight: 700;
 }
+
+
+/* ==================================================
+    31. TEXTO SELECCIONADO (::SELECTION)
+================================================== */
 
 ::selection {
     background-color: var(--color-primary-100);
