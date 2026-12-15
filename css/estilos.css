@@ -249,6 +249,7 @@ article.card {
     box-shadow: var(--shadow-sm);
     padding: 1rem;
     margin-block-start: 1rem;
+    margin-block-end: var(--space-md);
     position: relative;
     isolation: isolate;
 
@@ -351,12 +352,14 @@ article.card {
 .btn-primary {
     background-color: var(--brand);
     color: #ffffff;
+    min-height: 44px;
     font-size: var(--text-sm);
     font-weight: 700;
     border: none;
     border-radius: var(--radius-md);
     cursor: pointer;
     display: inline-block;
+    padding-block: 0.625rem;
     padding: 0.75rem 1.25rem;
     line-height: 1.5;
 
@@ -570,6 +573,7 @@ section > h2 {
 
 .book-specs li::marker {
     color: var(--brand);
+    content: "▪ ";
     font-weight: 700;
 }
 
